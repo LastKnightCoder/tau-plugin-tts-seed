@@ -1,0 +1,13 @@
+{
+  "id": "tau.tts-seed",
+  "name": "豆包语音合成",
+  "description": "使用豆包 Seed TTS 2.0 朗读文字、生成播客，支持音色选择、语速调整与语气指令。",
+  "categories": ["voice"],
+  "keywords": ["豆包", "Seed TTS", "火山引擎", "朗读", "语音合成"],
+  "version": "0.1.0",
+  "targets": {
+    "desktop": { "minAppVersion": "0.60.2" },
+    "android": { "minAppVersion": "0.2.9" },
+    "ios": { "minAppVersion": "0.2.9" }
+  }
+}
