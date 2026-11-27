@@ -36,13 +36,13 @@ pnpm exec vitest run --config validation/vitest.host.config.ts
 
 提供方只使用 `context.fetch`、`context.tts.register`、`context.settings.register`。同一个账号与模型实例固定配置；插件不维护全局当前账号。设置由两端渲染和保存；取消、停用、会话释放由宿主生命周期信号贯穿。
 
-用户安装入口与客户端版本限制由 Tau 的插件分发流程决定。GitHub Release 提供统一 ZIP，插件中心的首次提交与仓库绑定单独进行；发布工作流不自动上架。
+用户安装入口与客户端版本限制由 Tau 的插件分发流程决定。GitHub Release 提供统一 ZIP，插件中心的首次提交与仓库绑定单独进行；绑定后，正式标签会自动提交到插件中心。
 
 ## 标签发行
 
 1. 同步修改 package.json、manifest.json 的版本和 CHANGELOG.md，执行上述类型、协议测试与构建检查。
 2. 提交源码并推送 main 分支；创建对应的 `v<版本>` 标签并推送。
-3. `.github/workflows/release.yml` 校验标签版本，使用正式锁文件安装依赖、执行测试、检查类型并构建，然后发布 GitHub Release ZIP；预发布版本标记为 prerelease。
+3. `.github/workflows/release.yml` 校验标签版本，使用正式锁文件安装依赖、执行测试、检查类型并构建，然后发布 GitHub Release ZIP；预发布版本标记为 prerelease。正式版本另由同一工作流提交到已绑定的插件中心仓库。
 4. 确认工作流成功、Release 标签和附件一致后，在主仓库提交子模块指针。已发布版本使用新版本修复，不移动旧标签或覆盖附件。
 
 ## 本地验证记录
