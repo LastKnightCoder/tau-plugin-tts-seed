@@ -16,10 +16,10 @@
       "keywords": ["Doubao", "Seed TTS", "Volcengine", "Read aloud", "TTS"]
     }
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "targets": {
     "desktop": { "minAppVersion": "0.68.0" },
-    "android": { "minAppVersion": "0.6.0" },
-    "ios": { "minAppVersion": "0.6.0" }
+    "android": { "minAppVersion": "0.7.0" },
+    "ios": { "minAppVersion": "0.7.0" }
   }
 }
